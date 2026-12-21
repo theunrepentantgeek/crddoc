@@ -1,6 +1,6 @@
 module github.com/theunrepentantgeek/crddoc
 
-go 1.26.0
+go 1.27.0
 
 require (
 	github.com/dave/dst v0.28.0
@@ -13,13 +13,12 @@ require (
 	github.com/shurcooL/markdownfmt v0.0.0-20231025213440-c8f16ef0855c
 	github.com/spf13/cobra v1.10.2
 	gopkg.in/yaml.v3 v3.0.1
-	k8s.io/apimachinery v0.37.4
+	k8s.io/apimachinery v0.38.0
 )
 
 require (
 	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
-	github.com/kr/text v0.2.0 // indirect
 	github.com/mattn/go-colorable v0.1.14 // indirect
 	github.com/mattn/go-isatty v0.0.20 // indirect
 	github.com/mattn/go-runewidth v0.0.16 // indirect
