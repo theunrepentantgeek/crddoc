@@ -285,7 +285,6 @@ func (*PackageLoader) collectErrors(
 	errs <-chan error,
 	finalerror chan<- error,
 ) {
-	//nolint:prealloc // usual case will be zero errors
 	var allErrors []error
 	for err := range errs {
 		allErrors = append(allErrors, err)

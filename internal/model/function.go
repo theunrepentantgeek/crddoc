@@ -67,7 +67,7 @@ func TryNewFunction(
 
 // parseFieldList converts a dst.FieldList into a slice of Parameters.
 func parseFieldList(fields *dst.FieldList) []Parameter {
-	var params []Parameter
+	params := make([]Parameter, 0, len(fields.List))
 
 	for _, field := range fields.List {
 		params = append(params, parseField(field)...)
