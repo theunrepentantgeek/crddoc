@@ -222,6 +222,8 @@ func extractImplementingType(expr dst.Expr) (string, bool) {
 	case *dst.CompositeLit:
 		// Handle Type{} - value expression
 		return extractTypeName(t.Type), false
+	default:
+		// Not an implementation expression
 	}
 
 	return "", false

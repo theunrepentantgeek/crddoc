@@ -37,6 +37,7 @@ linters:
     - makezero
     - mirror
     - misspell
+    - modernize
     - nakedret
     - nestif
     - nilaway
@@ -122,14 +123,16 @@ linters:
     varnamelen:
       ignore-decls:
         - "g *github.com/onsi/gomega/internal.Gomega"
-    wsl-v5:
-      allow-cuddle-declarations: true
+    wsl_v5:
+      disable:
+        - decl # allow cuddled declarations
     custom:
       nilaway:
         type: module
         description: Static analysis tool to detect potential nil panics in Go code.
         settings:
           include-pkgs: github.com/theunrepentantgeek/crddoc, github.com/onsi/gomega
+          exclude-test-files: "true"
   exclusions:
     generated: lax
     presets:
@@ -141,6 +144,7 @@ linters:
       # Exclude specific linters from tests
       - linters:
           - cyclop
+          - goconst
         path: (.+)_test\.go
     paths:
       - third_party$
