@@ -37,6 +37,7 @@ linters:
     - makezero
     - mirror
     - misspell
+    - modernize
     - nakedret
     - nestif
     - nilaway

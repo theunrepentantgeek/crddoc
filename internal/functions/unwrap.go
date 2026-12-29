@@ -1,6 +1,7 @@
 package functions
 
 import (
+	"slices"
 	"strings"
 	"unicode"
 	"unicode/utf8"
@@ -79,13 +80,7 @@ type commentBlock struct {
 }
 
 func containsList(content []string) bool {
-	for _, line := range content {
-		if isListItem(line) {
-			return true
-		}
-	}
-
-	return false
+	return slices.ContainsFunc(content, isListItem)
 }
 
 func splitCommentBlocks(content []string) []commentBlock {
