@@ -64,11 +64,9 @@ func NewObjectType(
 	description []string,
 ) *Object {
 	return &Object{
-		TypeReference: TypeReference{
-			name:    name,
-			display: name,
-			id:      id,
-		},
+		name:        name,
+		display:     name,
+		id:          id,
 		properties:  make(map[string]*Property),
 		functions:   make(map[string]*Function),
 		description: description,

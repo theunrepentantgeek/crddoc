@@ -47,11 +47,9 @@ func TryNewInterface(
 	description = formatComments(description, name)
 
 	result := &Interface{
-		TypeReference: TypeReference{
-			name:    name,
-			display: name,
-			id:      id,
-		},
+		name:        name,
+		display:     name,
+		id:          id,
 		methods:     make(map[string]*Function),
 		description: description,
 	}
